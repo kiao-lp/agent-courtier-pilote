@@ -1,0 +1,9 @@
+/apm_modules/
+/.apm-local/
+/.agents/skills/
+/.codex/agents/
+/AGENTS.md
+
+
+# APM dependencies
+apm_modules/

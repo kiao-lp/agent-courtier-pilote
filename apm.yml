@@ -1,0 +1,117 @@
+{
+  "name": "agent-courtier-pilote",
+  "version": "0.1.0",
+  "description": "Recette des appels HTTP délégués de KIAO.",
+  "targets": [
+    "codex"
+  ],
+  "dependencies": {
+    "apm": [
+      {
+        "alias": "courtier-asana",
+        "git": "https://github.com/kiao-lp/integration-asana.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-azure-key-vault",
+        "git": "https://github.com/kiao-lp/integration-azure-key-vault.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-azure-speech",
+        "git": "https://github.com/kiao-lp/integration-azure-speech.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-bitbucket",
+        "git": "https://github.com/kiao-lp/integration-bitbucket.git",
+        "ref": "v0.2.0"
+      },
+      {
+        "alias": "courtier-confluence",
+        "git": "https://github.com/kiao-lp/integration-confluence.git",
+        "ref": "v0.2.0"
+      },
+      {
+        "alias": "courtier-duckduckgo",
+        "git": "https://github.com/kiao-lp/integration-duckduckgo.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-fetch",
+        "git": "https://github.com/kiao-lp/integration-fetch.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-ghcr",
+        "git": "https://github.com/kiao-lp/integration-ghcr.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-git-ssh",
+        "git": "https://github.com/kiao-lp/integration-git-ssh.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-github",
+        "git": "https://github.com/kiao-lp/integration-github.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-google-downloads",
+        "git": "https://github.com/kiao-lp/integration-google-downloads.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-google-speech",
+        "git": "https://github.com/kiao-lp/integration-google-speech.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-jira",
+        "git": "https://github.com/kiao-lp/integration-jira.git",
+        "ref": "v0.2.0"
+      },
+      {
+        "alias": "courtier-markitdown",
+        "git": "https://github.com/kiao-lp/integration-markitdown.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-openai-responses",
+        "git": "https://github.com/kiao-lp/integration-openai-responses.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-papers",
+        "git": "https://github.com/kiao-lp/integration-papers.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-playwright",
+        "git": "https://github.com/kiao-lp/integration-playwright.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-searxng",
+        "git": "https://github.com/kiao-lp/integration-searxng.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-sharepoint",
+        "git": "https://github.com/kiao-lp/integration-sharepoint.git",
+        "ref": "v0.2.0"
+      },
+      {
+        "alias": "courtier-vps-deploy",
+        "git": "https://github.com/kiao-lp/integration-vps-deploy.git",
+        "ref": "v0.1.0"
+      },
+      {
+        "alias": "courtier-xray",
+        "git": "https://github.com/kiao-lp/integration-xray.git",
+        "ref": "v0.3.0"
+      }
+    ]
+  }
+}
