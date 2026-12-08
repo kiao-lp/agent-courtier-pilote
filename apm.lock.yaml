@@ -83,9 +83,9 @@ dependencies:
   alias: courtier-azure-speech
   name: courtier-azure-speech
   host: github.com
-  resolved_commit: 637b3182d99ed03345b05e81dcedda8dfea0e254
-  resolved_ref: v0.1.0
-  version: 0.1.0
+  resolved_commit: 11b9ad5b00eabc7fa7333839578d85313c00f751
+  resolved_ref: v0.1.1
+  version: 0.1.1
   package_type: hybrid
   deployed_files:
   - .agents/skills/courtier-azure-speech
@@ -102,23 +102,25 @@ dependencies:
   - .agents/skills/courtier-azure-speech/provider/gateway.py
   - .agents/skills/courtier-azure-speech/scripts/client.py
   - .agents/skills/courtier-azure-speech/tests/cases.json
+  - .agents/skills/courtier-azure-speech/tests/test_adapter.py
   - .agents/skills/courtier-azure-speech/tests/test_client.py
   deployed_file_hashes:
     .agents/skills/courtier-azure-speech/.gitignore: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
     .agents/skills/courtier-azure-speech/README.md: sha256:19810b6ad587b1ebeba4e4cc2e9adc903f33e9c3c23d47ce4a8161e07b56c8bd
     .agents/skills/courtier-azure-speech/SKILL.md: sha256:566e4fd0bab28cf9bfe503a0634d606f07dc7c5976de35cae22685f4025715a9
-    .agents/skills/courtier-azure-speech/apm.yml: sha256:ee51429dc24322aec18aaf082d0f697ff541ce3c9709c735532f0faf8564b43f
+    .agents/skills/courtier-azure-speech/apm.yml: sha256:158b424250d1ae5ed5bcf61a2ea79256829ca06e2ffc24eaa7da05c2d3fdca59
     .agents/skills/courtier-azure-speech/examples/calls.json: sha256:66ae1768da35885a7678bfb83b6bf31b73cfb3ad010df935f9ff449227779443
     .agents/skills/courtier-azure-speech/examples/provider.json: sha256:ac19f85bcdaf8059c83c6e42ee933aa51fc3c86e85238f043aec418edc8f646c
     .agents/skills/courtier-azure-speech/kiao-broker.json: sha256:02f979a58594e7edc396ad47ce811f28653d91683f581b0456ffb768a6a09c1f
     .agents/skills/courtier-azure-speech/openapi.json: sha256:ad86f20e9b1ccc1832f2c732fd8a08e29c45de467b382ac45bf1dd601f9e94c7
-    .agents/skills/courtier-azure-speech/provider/adapter.py: sha256:dc868efc953b188109ab759b50e7650c4203fed0d3ca1c9ba7b0a8f2ba41a102
+    .agents/skills/courtier-azure-speech/provider/adapter.py: sha256:757263ea354ef69d05824d65f313b8258b90d1b469b071726605f5c38791e272
     .agents/skills/courtier-azure-speech/provider/document.py: sha256:c7ef148d0168d491a6679a92f37536cc3a5456a03fc07f0ec280782bb516a91b
     .agents/skills/courtier-azure-speech/provider/gateway.py: sha256:6ac40e9ab58753c5d20508e17e1edfe247d2502161a9e0c405a684d9c6700a1d
     .agents/skills/courtier-azure-speech/scripts/client.py: sha256:52c7c446eaa76ce284616b08d82ef3d148127f304e87f85ba808aac0c24f4a60
     .agents/skills/courtier-azure-speech/tests/cases.json: sha256:a09f30199f45c768af8f7d1489bbc6ef5757416982f3a575b1add79c7fe21496
+    .agents/skills/courtier-azure-speech/tests/test_adapter.py: sha256:de6533ca8acd5efe551b1c8b6c0ea5074308eff3d4f5a9a3787996a26aa4ba1e
     .agents/skills/courtier-azure-speech/tests/test_client.py: sha256:a8418891c0e8c636d9cb922bdfa2801f763c9a83a85573497814411c66eff505
-  content_hash: sha256:b80cf9afc5ebe4c9cc0700684f749e19975870353a3a570aaba73997ac4a130c
+  content_hash: sha256:a3f7121ba4867c25d35bca640e53420dff176e64467d4c4e6b2c4f88d5b41bdf
   package_targets:
   - claude
   - codex
@@ -1504,7 +1506,7 @@ deployments:
   owners:
   - kiao-lp/integration-azure-speech
   active_owner: kiao-lp/integration-azure-speech
-  content_hash: sha256:ee51429dc24322aec18aaf082d0f697ff541ce3c9709c735532f0faf8564b43f
+  content_hash: sha256:158b424250d1ae5ed5bcf61a2ea79256829ca06e2ffc24eaa7da05c2d3fdca59
 - kind: project-relative
   target: codex
   value: .agents/skills/courtier-azure-speech/examples/calls.json
@@ -1549,7 +1551,7 @@ deployments:
   owners:
   - kiao-lp/integration-azure-speech
   active_owner: kiao-lp/integration-azure-speech
-  content_hash: sha256:dc868efc953b188109ab759b50e7650c4203fed0d3ca1c9ba7b0a8f2ba41a102
+  content_hash: sha256:757263ea354ef69d05824d65f313b8258b90d1b469b071726605f5c38791e272
 - kind: project-relative
   target: codex
   value: .agents/skills/courtier-azure-speech/provider/document.py
@@ -1586,6 +1588,15 @@ deployments:
   - kiao-lp/integration-azure-speech
   active_owner: kiao-lp/integration-azure-speech
   content_hash: sha256:a09f30199f45c768af8f7d1489bbc6ef5757416982f3a575b1add79c7fe21496
+- kind: project-relative
+  target: codex
+  value: .agents/skills/courtier-azure-speech/tests/test_adapter.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/integration-azure-speech
+  active_owner: kiao-lp/integration-azure-speech
+  content_hash: sha256:de6533ca8acd5efe551b1c8b6c0ea5074308eff3d4f5a9a3787996a26aa4ba1e
 - kind: project-relative
   target: codex
   value: .agents/skills/courtier-azure-speech/tests/test_client.py
